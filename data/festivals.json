@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-28T07:55:40.774216+00:00",
+  "updatedAt": "2026-11-28T20:11:36.485699+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-11-28T07:55:40.774216+00:00",
+    "updatedAt": "2026-11-28T20:11:36.485699+00:00",
     "complete": true,
     "countries": {
       "BE": {
         "status": "complete",
-        "scanned": 31
+        "scanned": 30
       },
       "NL": {
         "status": "complete",
-        "scanned": 84
+        "scanned": 80
       },
       "FR": {
         "status": "complete",
@@ -19,11 +19,11 @@
       },
       "DE": {
         "status": "complete",
-        "scanned": 58
+        "scanned": 57
       },
       "ES": {
         "status": "complete",
-        "scanned": 15
+        "scanned": 14
       },
       "IT": {
         "status": "complete",
@@ -35,11 +35,11 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 646
+        "scanned": 635
       },
       "CH": {
         "status": "complete",
-        "scanned": 23
+        "scanned": 21
       },
       "AT": {
         "status": "complete",
@@ -47,11 +47,11 @@
       },
       "PL": {
         "status": "complete",
-        "scanned": 78
+        "scanned": 76
       },
       "CZ": {
         "status": "complete",
-        "scanned": 22
+        "scanned": 21
       },
       "HR": {
         "status": "complete",
@@ -63,7 +63,7 @@
       },
       "DK": {
         "status": "complete",
-        "scanned": 26
+        "scanned": 23
       },
       "SE": {
         "status": "complete",
@@ -71,7 +71,7 @@
       },
       "IE": {
         "status": "complete",
-        "scanned": 51
+        "scanned": 50
       },
       "NO": {
         "status": "complete",
@@ -103,48 +103,10 @@
       }
     },
     "failedCountries": [],
-    "candidateCount": 30
+    "candidateCount": 28
   },
   "note": "Discovery candidates only; festival identity and ticket availability require review.",
   "events": [
-    {
-      "id": "Z698xZu3Z16v7K4-Zv",
-      "name": "Tension Winter Festival 2026 | 2 day ticket (27+28.11.2026)",
-      "city": "Basel",
-      "country": "Suisse",
-      "countryCode": "CH",
-      "date": "2026-11-28",
-      "url": "https://www.ticketmaster.ch/event/tension-winter-festival-2026-%7C-2-day-ticket-2728112026--tickets/1113561001?language=en-us",
-      "source": "Ticketmaster Discovery API",
-      "genres": [
-        "Dance/Electronic"
-      ],
-      "genreScope": "electronic_broad",
-      "festivalConfidence": "unverified",
-      "salesStart": "2026-07-08T10:00:00Z",
-      "salesEnd": "2026-11-27T19:00:00Z",
-      "eventStatus": "offsale",
-      "saleStatus": "unverified"
-    },
-    {
-      "id": "Z698xZu3Z16v7OPvA7",
-      "name": "Tension Winter Festival 2026 | Saturday",
-      "city": "Basel",
-      "country": "Suisse",
-      "countryCode": "CH",
-      "date": "2026-11-28",
-      "url": "https://www.ticketmaster.ch/event/tension-winter-festival-2026-%7C-saturday-tickets/1120941144?language=en-us",
-      "source": "Ticketmaster Discovery API",
-      "genres": [
-        "Dance/Electronic"
-      ],
-      "genreScope": "electronic_broad",
-      "festivalConfidence": "unverified",
-      "salesStart": "2026-08-12T14:06:00Z",
-      "salesEnd": "2026-11-29T04:00:00Z",
-      "eventStatus": "onsale",
-      "saleStatus": "unverified"
-    },
     {
       "id": "Z698xZu3Z16vJebxpZ",
       "name": "SnowRow Festival Arosa | Weekend Pass (18.-20.12.2026)",
@@ -491,7 +453,7 @@
       "festivalConfidence": "unverified",
       "salesStart": "2026-11-28T09:00:00Z",
       "salesEnd": "2027-07-04T16:00:00Z",
-      "eventStatus": "offsale",
+      "eventStatus": "onsale",
       "saleStatus": "unverified"
     },
     {
