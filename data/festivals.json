@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-30T08:33:00.611734+00:00",
+  "updatedAt": "2026-12-01T02:19:20.019801+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-11-30T08:33:00.611734+00:00",
+    "updatedAt": "2026-12-01T02:19:20.019801+00:00",
     "complete": true,
     "countries": {
       "BE": {
@@ -19,11 +19,11 @@
       },
       "DE": {
         "status": "complete",
-        "scanned": 56
+        "scanned": 59
       },
       "ES": {
         "status": "complete",
-        "scanned": 14
+        "scanned": 17
       },
       "IT": {
         "status": "complete",
@@ -35,7 +35,7 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 625
+        "scanned": 633
       },
       "CH": {
         "status": "complete",
@@ -67,11 +67,11 @@
       },
       "SE": {
         "status": "complete",
-        "scanned": 13
+        "scanned": 14
       },
       "IE": {
         "status": "complete",
-        "scanned": 50
+        "scanned": 51
       },
       "NO": {
         "status": "complete",
@@ -103,7 +103,7 @@
       }
     },
     "failedCountries": [],
-    "candidateCount": 28
+    "candidateCount": 30
   },
   "note": "Discovery candidates only; festival identity and ticket availability require review.",
   "events": [
@@ -281,6 +281,26 @@
       "festivalConfidence": "unverified",
       "salesStart": "2026-11-27T10:00:00Z",
       "salesEnd": "2027-06-12T22:00:00Z",
+      "eventStatus": "onsale",
+      "saleStatus": "unverified"
+    },
+    {
+      "id": "LvZ18QYgMYYQq8lLTYgxu",
+      "name": "Daresbury Festival 2027",
+      "city": "Warrington",
+      "country": "Royaume-Uni",
+      "countryCode": "GB",
+      "date": "2027-06-19",
+      "url": "https://www.universe.com/events/daresbury-festival-2027-tickets-FYM587?ref=ticketmaster",
+      "source": "Ticketmaster Discovery API",
+      "genres": [
+        "Club Dance",
+        "Dance/Electronic"
+      ],
+      "genreScope": "electronic_broad",
+      "festivalConfidence": "unverified",
+      "salesStart": "2026-11-30T13:18:59Z",
+      "salesEnd": "2027-06-19T22:00:00Z",
       "eventStatus": "onsale",
       "saleStatus": "unverified"
     },
@@ -719,6 +739,25 @@
       "festivalConfidence": "unverified",
       "salesStart": "2026-11-27T10:00:00Z",
       "salesEnd": "2027-08-21T22:00:00Z",
+      "eventStatus": "onsale",
+      "saleStatus": "unverified"
+    },
+    {
+      "id": "Z698xZC2Z1kvy434t",
+      "name": "Meute - KOSMOS LIVE - Open Air",
+      "city": "Hamburg",
+      "country": "Allemagne",
+      "countryCode": "DE",
+      "date": "2028-04-09",
+      "url": "https://www.ticketmaster.de/event/meute-kosmos-live-open-air-tickets/79552569?language=en-us",
+      "source": "Ticketmaster Discovery API",
+      "genres": [
+        "Dance/Electronic"
+      ],
+      "genreScope": "electronic_broad",
+      "festivalConfidence": "unverified",
+      "salesStart": "2026-11-30T13:00:00Z",
+      "salesEnd": "2028-04-09T18:00:00Z",
       "eventStatus": "onsale",
       "saleStatus": "unverified"
     }
