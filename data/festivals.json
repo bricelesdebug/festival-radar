@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T02:19:20.019801+00:00",
+  "updatedAt": "2026-12-02T02:46:13.677273+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-01T02:19:20.019801+00:00",
+    "updatedAt": "2026-12-02T02:46:13.677273+00:00",
     "complete": true,
     "countries": {
       "BE": {
@@ -11,7 +11,7 @@
       },
       "NL": {
         "status": "complete",
-        "scanned": 80
+        "scanned": 79
       },
       "FR": {
         "status": "complete",
@@ -27,7 +27,7 @@
       },
       "IT": {
         "status": "complete",
-        "scanned": 20
+        "scanned": 21
       },
       "PT": {
         "status": "complete",
@@ -35,7 +35,7 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 633
+        "scanned": 643
       },
       "CH": {
         "status": "complete",
@@ -67,15 +67,15 @@
       },
       "SE": {
         "status": "complete",
-        "scanned": 14
+        "scanned": 23
       },
       "IE": {
         "status": "complete",
-        "scanned": 51
+        "scanned": 52
       },
       "NO": {
         "status": "complete",
-        "scanned": 19
+        "scanned": 21
       },
       "FI": {
         "status": "complete",
@@ -103,7 +103,7 @@
       }
     },
     "failedCountries": [],
-    "candidateCount": 30
+    "candidateCount": 31
   },
   "note": "Discovery candidates only; festival identity and ticket availability require review.",
   "events": [
@@ -242,7 +242,7 @@
       "festivalConfidence": "unverified",
       "salesStart": "2026-12-01T10:00:00Z",
       "salesEnd": "2027-06-06T21:30:00Z",
-      "eventStatus": "offsale",
+      "eventStatus": "onsale",
       "saleStatus": "unverified"
     },
     {
@@ -513,6 +513,26 @@
       "festivalConfidence": "unverified",
       "salesStart": "2026-09-04T08:00:00Z",
       "salesEnd": "2027-07-02T16:00:00Z",
+      "eventStatus": "onsale",
+      "saleStatus": "unverified"
+    },
+    {
+      "id": "LvZ18QmdJh99BnCcHjdKO",
+      "name": "Labyrinth Open Air: Sasha & John Digweed 6 Hr Set + Moodymann Extended Set",
+      "city": "Bedford",
+      "country": "Royaume-Uni",
+      "countryCode": "GB",
+      "date": "2027-07-03",
+      "url": "https://www.universe.com/events/labyrinth-open-air-sasha-john-digweed-6-hr-set-moodymann-extended-set-tickets-ZVXYL4?ref=ticketmaster",
+      "source": "Ticketmaster Discovery API",
+      "genres": [
+        "Club Dance",
+        "Dance/Electronic"
+      ],
+      "genreScope": "electronic_broad",
+      "festivalConfidence": "unverified",
+      "salesStart": "2026-10-27T17:59:09Z",
+      "salesEnd": "2027-07-03T21:30:00Z",
       "eventStatus": "onsale",
       "saleStatus": "unverified"
     },
