@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T02:46:13.677273+00:00",
+  "updatedAt": "2026-12-03T07:34:37.409949+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-02T02:46:13.677273+00:00",
+    "updatedAt": "2026-12-03T07:34:37.409949+00:00",
     "complete": true,
     "countries": {
       "BE": {
@@ -11,7 +11,7 @@
       },
       "NL": {
         "status": "complete",
-        "scanned": 79
+        "scanned": 86
       },
       "FR": {
         "status": "complete",
@@ -19,7 +19,7 @@
       },
       "DE": {
         "status": "complete",
-        "scanned": 59
+        "scanned": 58
       },
       "ES": {
         "status": "complete",
@@ -35,7 +35,7 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 643
+        "scanned": 641
       },
       "CH": {
         "status": "complete",
@@ -51,7 +51,7 @@
       },
       "CZ": {
         "status": "complete",
-        "scanned": 21
+        "scanned": 20
       },
       "HR": {
         "status": "complete",
@@ -63,15 +63,15 @@
       },
       "DK": {
         "status": "complete",
-        "scanned": 22
+        "scanned": 23
       },
       "SE": {
         "status": "complete",
-        "scanned": 23
+        "scanned": 22
       },
       "IE": {
         "status": "complete",
-        "scanned": 52
+        "scanned": 50
       },
       "NO": {
         "status": "complete",
@@ -103,7 +103,7 @@
       }
     },
     "failedCountries": [],
-    "candidateCount": 31
+    "candidateCount": 33
   },
   "note": "Discovery candidates only; festival identity and ticket availability require review.",
   "events": [
@@ -739,6 +739,66 @@
       "festivalConfidence": "unverified",
       "salesStart": "2026-11-18T10:00:00Z",
       "salesEnd": "2027-08-11T14:30:00Z",
+      "eventStatus": "onsale",
+      "saleStatus": "unverified"
+    },
+    {
+      "id": "Z698xZC4Z1k8U7SaP",
+      "name": "Suset Festival 2027 - 1-Day: Friday",
+      "city": "Esbjerg",
+      "country": "Danemark",
+      "countryCode": "DK",
+      "date": "2027-08-20",
+      "url": "https://www.ticketmaster.dk/event/suset-festival-2027-1-day-friday-tickets/436133265?language=en-us",
+      "source": "Ticketmaster Discovery API",
+      "genres": [
+        "Alternative Rap",
+        "Dance/Electronic",
+        "Hip-Hop/Rap",
+        "Other",
+        "Pop",
+        "Pop Rock",
+        "R&B",
+        "Rock",
+        "Soul",
+        "Undefined",
+        "Urban"
+      ],
+      "genreScope": "electronic_broad",
+      "festivalConfidence": "unverified",
+      "salesStart": "2026-12-02T07:00:00Z",
+      "salesEnd": "2027-08-20T18:00:00Z",
+      "eventStatus": "onsale",
+      "saleStatus": "unverified"
+    },
+    {
+      "id": "Z698xZC4Z1kakraAA",
+      "name": "Suset Festival 2027 - 1-Day: Saturday",
+      "city": "Esbjerg",
+      "country": "Danemark",
+      "countryCode": "DK",
+      "date": "2027-08-21",
+      "url": "https://www.ticketmaster.dk/event/suset-festival-2027-1-day-saturday-tickets/246789145?language=en-us",
+      "source": "Ticketmaster Discovery API",
+      "genres": [
+        "Alternative",
+        "Alternative Rock",
+        "Club Dance",
+        "Dance/Electronic",
+        "Electronic",
+        "Hip-Hop/Rap",
+        "Indie Pop",
+        "Other",
+        "Pop",
+        "Pop Rock",
+        "Rock",
+        "Undefined",
+        "Urban"
+      ],
+      "genreScope": "electronic_broad",
+      "festivalConfidence": "unverified",
+      "salesStart": "2026-12-02T07:00:00Z",
+      "salesEnd": "2027-08-21T18:00:00Z",
       "eventStatus": "onsale",
       "saleStatus": "unverified"
     },
