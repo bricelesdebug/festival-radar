@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-03T07:34:37.409949+00:00",
+  "updatedAt": "2026-12-04T07:59:03.325745+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-03T07:34:37.409949+00:00",
+    "updatedAt": "2026-12-04T07:59:03.325745+00:00",
     "complete": true,
     "countries": {
       "BE": {
@@ -11,7 +11,7 @@
       },
       "NL": {
         "status": "complete",
-        "scanned": 86
+        "scanned": 83
       },
       "FR": {
         "status": "complete",
@@ -19,11 +19,11 @@
       },
       "DE": {
         "status": "complete",
-        "scanned": 58
+        "scanned": 60
       },
       "ES": {
         "status": "complete",
-        "scanned": 17
+        "scanned": 18
       },
       "IT": {
         "status": "complete",
@@ -39,15 +39,15 @@
       },
       "CH": {
         "status": "complete",
-        "scanned": 21
+        "scanned": 22
       },
       "AT": {
         "status": "complete",
-        "scanned": 4
+        "scanned": 5
       },
       "PL": {
         "status": "complete",
-        "scanned": 73
+        "scanned": 72
       },
       "CZ": {
         "status": "complete",
@@ -67,15 +67,15 @@
       },
       "SE": {
         "status": "complete",
-        "scanned": 22
+        "scanned": 24
       },
       "IE": {
         "status": "complete",
-        "scanned": 50
+        "scanned": 52
       },
       "NO": {
         "status": "complete",
-        "scanned": 21
+        "scanned": 20
       },
       "FI": {
         "status": "complete",
@@ -423,51 +423,29 @@
       "city": "Beuningen Gld",
       "country": "Pays-Bas",
       "countryCode": "NL",
-      "date": "2027-07-02",
+      "date": "2027-07-01",
       "url": "https://www.ticketmaster.nl/event/down-the-rabbit-hole-2027-festivalticket-tickets/1273618088?language=en-us",
       "source": "Ticketmaster Discovery API",
       "genres": [
-        "Acid House",
-        "Acid Techno",
-        "Adult Alternative Pop/Rock",
-        "Afro-Pop",
         "Alternative",
+        "Alternative Folk",
         "Alternative Rock",
-        "Ambient Electronica",
-        "Ambient House",
-        "Ambient Techno",
+        "Blues",
         "Club Dance",
-        "Country",
-        "Dance Pop",
         "Dance/Electronic",
-        "Electro-Techno",
-        "Experimental",
+        "Disco",
         "Folk",
-        "Funk-Rock",
-        "Funky Breaks",
-        "Goth Metal",
-        "Heavy Metal",
         "Hip-Hop/Rap",
-        "House",
-        "Indie Pop",
         "Indie Rock",
-        "Metal",
+        "Industrial",
+        "Japanese Pop",
         "Other",
         "Pop",
-        "Punk",
+        "Power Pop",
         "R&B",
-        "Rap-Rock",
         "Rock",
         "Singer-Songwriter",
-        "Soul",
-        "Stoner Metal",
-        "Tech-House",
-        "Techno",
-        "Trance",
-        "Undefined",
-        "Urban",
-        "World",
-        "World Dance"
+        "Undefined"
       ],
       "genreScope": "electronic_broad",
       "festivalConfidence": "unverified",
