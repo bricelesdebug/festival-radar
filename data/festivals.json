@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T02:08:54.701385+00:00",
+  "updatedAt": "2026-12-08T18:37:40.067291+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-08T02:08:54.701385+00:00",
+    "updatedAt": "2026-12-08T18:37:40.067291+00:00",
     "complete": true,
     "countries": {
       "BE": {
@@ -11,7 +11,7 @@
       },
       "NL": {
         "status": "complete",
-        "scanned": 77
+        "scanned": 80
       },
       "FR": {
         "status": "complete",
@@ -35,11 +35,11 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 616
+        "scanned": 621
       },
       "CH": {
         "status": "complete",
-        "scanned": 22
+        "scanned": 23
       },
       "AT": {
         "status": "complete",
@@ -71,7 +71,7 @@
       },
       "IE": {
         "status": "complete",
-        "scanned": 54
+        "scanned": 55
       },
       "NO": {
         "status": "complete",
@@ -103,7 +103,7 @@
       }
     },
     "failedCountries": [],
-    "candidateCount": 33
+    "candidateCount": 34
   },
   "note": "Discovery candidates only; festival identity and ticket availability require review.",
   "events": [
@@ -718,6 +718,36 @@
       "salesStart": "2026-11-18T10:00:00Z",
       "salesEnd": "2027-08-11T14:30:00Z",
       "eventStatus": "onsale",
+      "saleStatus": "unverified"
+    },
+    {
+      "id": "Z698xZbpZ16vCajUqV",
+      "name": "Lowlands 2027 - Festivalticket",
+      "city": "Biddinghuizen",
+      "country": "Pays-Bas",
+      "countryCode": "NL",
+      "date": "2027-08-20",
+      "url": "https://www.ticketmaster.nl/event/lowlands-2027-festivalticket-tickets/1389736774?language=en-us",
+      "source": "Ticketmaster Discovery API",
+      "genres": [
+        "African Jazz",
+        "Alternative",
+        "Alternative Rock",
+        "Club Dance",
+        "Dance/Electronic",
+        "European Pop",
+        "Hip-Hop/Rap",
+        "Indie Pop",
+        "Jazz",
+        "Pop",
+        "Rock",
+        "Urban"
+      ],
+      "genreScope": "electronic_broad",
+      "festivalConfidence": "unverified",
+      "salesStart": "2026-12-12T09:00:00Z",
+      "salesEnd": "2027-08-23T21:00:00Z",
+      "eventStatus": "offsale",
       "saleStatus": "unverified"
     },
     {
