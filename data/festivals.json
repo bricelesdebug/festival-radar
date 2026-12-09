@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T18:37:40.067291+00:00",
+  "updatedAt": "2026-12-09T11:33:06.613504+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-08T18:37:40.067291+00:00",
+    "updatedAt": "2026-12-09T11:33:06.613504+00:00",
     "complete": true,
     "countries": {
       "BE": {
@@ -35,7 +35,7 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 621
+        "scanned": 620
       },
       "CH": {
         "status": "complete",
@@ -63,7 +63,7 @@
       },
       "DK": {
         "status": "complete",
-        "scanned": 22
+        "scanned": 23
       },
       "SE": {
         "status": "complete",
@@ -71,7 +71,7 @@
       },
       "IE": {
         "status": "complete",
-        "scanned": 55
+        "scanned": 56
       },
       "NO": {
         "status": "complete",
@@ -746,7 +746,7 @@
       "genreScope": "electronic_broad",
       "festivalConfidence": "unverified",
       "salesStart": "2026-12-12T09:00:00Z",
-      "salesEnd": "2027-08-23T21:00:00Z",
+      "salesEnd": "2027-08-22T21:00:00Z",
       "eventStatus": "offsale",
       "saleStatus": "unverified"
     },
