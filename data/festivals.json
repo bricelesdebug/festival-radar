@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T03:11:55.019477+00:00",
+  "updatedAt": "2026-12-10T22:55:11.963502+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-10T03:11:55.019477+00:00",
+    "updatedAt": "2026-12-10T22:55:11.963502+00:00",
     "complete": true,
     "countries": {
       "BE": {
@@ -11,7 +11,7 @@
       },
       "NL": {
         "status": "complete",
-        "scanned": 80
+        "scanned": 84
       },
       "FR": {
         "status": "complete",
@@ -19,15 +19,15 @@
       },
       "DE": {
         "status": "complete",
-        "scanned": 56
+        "scanned": 61
       },
       "ES": {
         "status": "complete",
-        "scanned": 16
+        "scanned": 17
       },
       "IT": {
         "status": "complete",
-        "scanned": 20
+        "scanned": 21
       },
       "PT": {
         "status": "complete",
@@ -35,19 +35,19 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 623
+        "scanned": 638
       },
       "CH": {
         "status": "complete",
-        "scanned": 23
+        "scanned": 24
       },
       "AT": {
         "status": "complete",
-        "scanned": 5
+        "scanned": 6
       },
       "PL": {
         "status": "complete",
-        "scanned": 70
+        "scanned": 73
       },
       "CZ": {
         "status": "complete",
@@ -63,11 +63,11 @@
       },
       "DK": {
         "status": "complete",
-        "scanned": 22
+        "scanned": 21
       },
       "SE": {
         "status": "complete",
-        "scanned": 25
+        "scanned": 27
       },
       "IE": {
         "status": "complete",
@@ -103,7 +103,7 @@
       }
     },
     "failedCountries": [],
-    "candidateCount": 34
+    "candidateCount": 35
   },
   "note": "Discovery candidates only; festival identity and ticket availability require review.",
   "events": [
@@ -625,6 +625,25 @@
       "saleStatus": "unverified"
     },
     {
+      "id": "ZG9rmIYnyZaee1",
+      "name": "Day 3 - DOV’E’ LIANA | Balena Festival",
+      "city": "Genova",
+      "country": "Italie",
+      "countryCode": "IT",
+      "date": "2027-07-24",
+      "url": "https://www.ticketmaster.it/biglietti/day-3-dove-liana-balena-festival-genova-24-07-2027/event/yaszhylc8s2k",
+      "source": "Ticketmaster Discovery API",
+      "genres": [
+        "Dance/Electronic"
+      ],
+      "genreScope": "electronic_broad",
+      "festivalConfidence": "unverified",
+      "salesStart": "2026-12-10T15:00:00Z",
+      "salesEnd": "2027-07-24T16:30:00Z",
+      "eventStatus": "onsale",
+      "saleStatus": "unverified"
+    },
+    {
       "id": "Z698xZu3Z1kk37yJb",
       "name": "Tension Festival 2027 | Friday",
       "city": "Basel",
@@ -735,6 +754,7 @@
         "Alternative Rock",
         "Club Dance",
         "Dance/Electronic",
+        "Dream Pop",
         "European Pop",
         "Hip-Hop/Rap",
         "Indie Pop",
