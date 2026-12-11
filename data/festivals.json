@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T22:55:11.963502+00:00",
+  "updatedAt": "2026-12-11T15:15:05.030475+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-10T22:55:11.963502+00:00",
+    "updatedAt": "2026-12-11T15:15:05.030475+00:00",
     "complete": true,
     "countries": {
       "BE": {
@@ -23,7 +23,7 @@
       },
       "ES": {
         "status": "complete",
-        "scanned": 17
+        "scanned": 18
       },
       "IT": {
         "status": "complete",
@@ -35,7 +35,7 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 638
+        "scanned": 641
       },
       "CH": {
         "status": "complete",
@@ -47,7 +47,7 @@
       },
       "PL": {
         "status": "complete",
-        "scanned": 73
+        "scanned": 74
       },
       "CZ": {
         "status": "complete",
@@ -63,7 +63,7 @@
       },
       "DK": {
         "status": "complete",
-        "scanned": 21
+        "scanned": 22
       },
       "SE": {
         "status": "complete",
@@ -751,16 +751,24 @@
       "genres": [
         "African Jazz",
         "Alternative",
+        "Alternative Rap",
         "Alternative Rock",
         "Club Dance",
+        "Dance Pop",
         "Dance/Electronic",
         "Dream Pop",
+        "Electro-Techno",
         "European Pop",
+        "Heavy Metal",
         "Hip-Hop/Rap",
         "Indie Pop",
         "Jazz",
+        "Metal",
         "Pop",
+        "R&B",
         "Rock",
+        "Soul",
+        "Techno",
         "Urban"
       ],
       "genreScope": "electronic_broad",
