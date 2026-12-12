@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T15:15:05.030475+00:00",
+  "updatedAt": "2026-12-12T09:41:13.538782+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-11T15:15:05.030475+00:00",
+    "updatedAt": "2026-12-12T09:41:13.538782+00:00",
     "complete": true,
     "countries": {
       "BE": {
@@ -11,7 +11,7 @@
       },
       "NL": {
         "status": "complete",
-        "scanned": 84
+        "scanned": 81
       },
       "FR": {
         "status": "complete",
@@ -19,7 +19,7 @@
       },
       "DE": {
         "status": "complete",
-        "scanned": 61
+        "scanned": 60
       },
       "ES": {
         "status": "complete",
@@ -35,7 +35,7 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 641
+        "scanned": 629
       },
       "CH": {
         "status": "complete",
@@ -47,7 +47,7 @@
       },
       "PL": {
         "status": "complete",
-        "scanned": 74
+        "scanned": 70
       },
       "CZ": {
         "status": "complete",
@@ -71,7 +71,7 @@
       },
       "IE": {
         "status": "complete",
-        "scanned": 56
+        "scanned": 55
       },
       "NO": {
         "status": "complete",
@@ -775,7 +775,7 @@
       "festivalConfidence": "unverified",
       "salesStart": "2026-12-12T09:00:00Z",
       "salesEnd": "2027-08-22T21:00:00Z",
-      "eventStatus": "offsale",
+      "eventStatus": "onsale",
       "saleStatus": "unverified"
     },
     {
