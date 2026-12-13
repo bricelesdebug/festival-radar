@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-12T09:41:13.538782+00:00",
+  "updatedAt": "2026-12-13T04:33:33.161583+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-12T09:41:13.538782+00:00",
+    "updatedAt": "2026-12-13T04:33:33.161583+00:00",
     "complete": true,
     "countries": {
       "BE": {
@@ -11,7 +11,7 @@
       },
       "NL": {
         "status": "complete",
-        "scanned": 81
+        "scanned": 77
       },
       "FR": {
         "status": "complete",
@@ -23,11 +23,11 @@
       },
       "ES": {
         "status": "complete",
-        "scanned": 18
+        "scanned": 17
       },
       "IT": {
         "status": "complete",
-        "scanned": 21
+        "scanned": 20
       },
       "PT": {
         "status": "complete",
@@ -35,7 +35,7 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 629
+        "scanned": 616
       },
       "CH": {
         "status": "complete",
@@ -47,7 +47,7 @@
       },
       "PL": {
         "status": "complete",
-        "scanned": 70
+        "scanned": 68
       },
       "CZ": {
         "status": "complete",
@@ -71,7 +71,7 @@
       },
       "IE": {
         "status": "complete",
-        "scanned": 55
+        "scanned": 54
       },
       "NO": {
         "status": "complete",
