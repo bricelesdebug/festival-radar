@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T08:38:50.338517+00:00",
+  "updatedAt": "2026-12-16T21:08:40.917412+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-16T08:38:50.338517+00:00",
+    "updatedAt": "2026-12-16T21:08:40.917412+00:00",
     "complete": true,
     "countries": {
       "BE": {
@@ -11,7 +11,7 @@
       },
       "NL": {
         "status": "complete",
-        "scanned": 81
+        "scanned": 83
       },
       "FR": {
         "status": "complete",
@@ -19,7 +19,7 @@
       },
       "DE": {
         "status": "complete",
-        "scanned": 61
+        "scanned": 63
       },
       "ES": {
         "status": "complete",
@@ -27,7 +27,7 @@
       },
       "IT": {
         "status": "complete",
-        "scanned": 20
+        "scanned": 19
       },
       "PT": {
         "status": "complete",
@@ -35,7 +35,7 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 625
+        "scanned": 631
       },
       "CH": {
         "status": "complete",
@@ -43,7 +43,7 @@
       },
       "AT": {
         "status": "complete",
-        "scanned": 6
+        "scanned": 5
       },
       "PL": {
         "status": "complete",
@@ -51,7 +51,7 @@
       },
       "CZ": {
         "status": "complete",
-        "scanned": 20
+        "scanned": 21
       },
       "HR": {
         "status": "complete",
@@ -63,7 +63,7 @@
       },
       "DK": {
         "status": "complete",
-        "scanned": 24
+        "scanned": 25
       },
       "SE": {
         "status": "complete",
@@ -103,7 +103,7 @@
       }
     },
     "failedCountries": [],
-    "candidateCount": 35
+    "candidateCount": 36
   },
   "note": "Discovery candidates only; festival identity and ticket availability require review.",
   "events": [
@@ -716,6 +716,29 @@
       "festivalConfidence": "unverified",
       "salesStart": "2026-11-27T15:00:00Z",
       "salesEnd": "2027-08-01T21:59:00Z",
+      "eventStatus": "onsale",
+      "saleStatus": "unverified"
+    },
+    {
+      "id": "Z698xZb_Z16vavQeJv",
+      "name": "Langs Akerselva 2027 - Festivalpass",
+      "city": "Oslo",
+      "country": "Norvège",
+      "countryCode": "NO",
+      "date": "2027-08-06",
+      "url": "https://www.ticketmaster.no/event/langs-akerselva-2027-festivalpass-tickets/1241682981?language=en-us",
+      "source": "Ticketmaster Discovery API",
+      "genres": [
+        "Club Dance",
+        "Dance/Electronic",
+        "Jazz",
+        "Pop",
+        "Rock"
+      ],
+      "genreScope": "electronic_broad",
+      "festivalConfidence": "unverified",
+      "salesStart": "2026-08-10T07:00:00Z",
+      "salesEnd": "2027-08-07T21:59:00Z",
       "eventStatus": "onsale",
       "saleStatus": "unverified"
     },
