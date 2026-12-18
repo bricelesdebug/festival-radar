@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T05:29:33.550260+00:00",
+  "updatedAt": "2026-12-18T12:53:40.265918+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-18T05:29:33.550260+00:00",
+    "updatedAt": "2026-12-18T12:53:40.265918+00:00",
     "complete": true,
     "countries": {
       "BE": {
         "status": "complete",
-        "scanned": 30
+        "scanned": 29
       },
       "NL": {
         "status": "complete",
-        "scanned": 83
+        "scanned": 86
       },
       "FR": {
         "status": "complete",
@@ -19,7 +19,7 @@
       },
       "DE": {
         "status": "complete",
-        "scanned": 63
+        "scanned": 64
       },
       "ES": {
         "status": "complete",
@@ -35,11 +35,11 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 639
+        "scanned": 647
       },
       "CH": {
         "status": "complete",
-        "scanned": 24
+        "scanned": 23
       },
       "AT": {
         "status": "complete",
@@ -47,7 +47,7 @@
       },
       "PL": {
         "status": "complete",
-        "scanned": 75
+        "scanned": 74
       },
       "CZ": {
         "status": "complete",
@@ -103,30 +103,10 @@
       }
     },
     "failedCountries": [],
-    "candidateCount": 36
+    "candidateCount": 35
   },
   "note": "Discovery candidates only; festival identity and ticket availability require review.",
   "events": [
-    {
-      "id": "Z698xZu3Z16vJebxpZ",
-      "name": "SnowRow Festival Arosa | Weekend Pass (18.-20.12.2026)",
-      "city": "Switzerland",
-      "country": "Suisse",
-      "countryCode": "CH",
-      "date": "2026-12-18",
-      "url": "https://www.ticketmaster.ch/event/snowrow-festival-arosa-%7C-weekend-pass-18-20122026--tickets/1982622580?language=en-us",
-      "source": "Ticketmaster Discovery API",
-      "genres": [
-        "Club Dance",
-        "Dance/Electronic"
-      ],
-      "genreScope": "electronic_broad",
-      "festivalConfidence": "unverified",
-      "salesStart": "2026-11-12T09:14:00Z",
-      "salesEnd": "2026-12-19T22:00:00Z",
-      "eventStatus": "onsale",
-      "saleStatus": "unverified"
-    },
     {
       "id": "G5dzZ_4BWk6P-",
       "name": "LOVE THE 90s FESTIVAL ",
