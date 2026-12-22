@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-22T00:42:13.033475+00:00",
+  "updatedAt": "2026-12-22T14:11:08.966170+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-22T00:42:13.033475+00:00",
+    "updatedAt": "2026-12-22T14:11:08.966170+00:00",
     "complete": true,
     "countries": {
       "BE": {
         "status": "complete",
-        "scanned": 27
+        "scanned": 28
       },
       "NL": {
         "status": "complete",
-        "scanned": 83
+        "scanned": 84
       },
       "FR": {
         "status": "complete",
