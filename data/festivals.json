@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T21:56:13.046938+00:00",
+  "updatedAt": "2026-12-27T05:52:25.247224+00:00",
   "source": "Ticketmaster Discovery API",
   "collection": {
-    "updatedAt": "2026-12-26T21:56:13.046938+00:00",
+    "updatedAt": "2026-12-27T05:52:25.247224+00:00",
     "complete": true,
     "countries": {
       "BE": {
@@ -35,7 +35,7 @@
       },
       "GB": {
         "status": "complete",
-        "scanned": 622
+        "scanned": 619
       },
       "CH": {
         "status": "complete",
